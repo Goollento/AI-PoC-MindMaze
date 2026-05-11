@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# Data and runs
+data/
+mne_data/
+*.fif
+*.edf
+*.gdf
+runs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+*.log
